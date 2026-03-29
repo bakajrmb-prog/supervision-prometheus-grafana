@@ -1,0 +1,10 @@
+# Données Docker (volumes)
+prometheus_data/
+grafana_data/
+
+# Fichiers sensibles
+*.env
+.env
+
+# Logs
+*.log
